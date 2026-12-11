@@ -6,6 +6,8 @@
 
 An MCP server for the Mamba Labs Account Hiring Watch actor on Apify. Send a list of company domains. Each run reads every company's own job board and returns only what changed since the last run: new, closed, and reposted postings, each with its seniority level, the full job description, a stable posting key, and 30 day hiring velocity per company.
 
+![Account Hiring Watch output sample](docs/screenshots/account-hiring-watch.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
